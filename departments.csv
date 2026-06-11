@@ -1,0 +1,11 @@
+dept_id,dept_name,head_prof_id,building
+1,Computer Science,39,A
+2,Mathematics,29,B
+3,Physics,15,C
+4,Biology,43,D
+5,Chemistry,8,E
+6,History,21,F
+7,English,39,G
+8,Economics,19,H
+9,Psychology,23,I
+10,Engineering,11,J

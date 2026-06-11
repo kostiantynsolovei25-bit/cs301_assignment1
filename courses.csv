@@ -1,0 +1,101 @@
+course_id,course_name,dept_id,prof_id,credits
+1,Advanced Psychology,6,42,4
+2,Intro to Engineering,10,44,3
+3,Principles of Economics,4,24,1
+4,Intro to Mathematics,6,15,4
+5,Principles of Chemistry,2,32,4
+6,Advanced Computer Science,10,32,2
+7,Advanced Engineering,2,24,4
+8,Intro to Mathematics,10,41,4
+9,Topics in Mathematics,4,49,2
+10,Advanced Physics,8,49,3
+11,Topics in Psychology,7,12,4
+12,Advanced Chemistry,9,39,2
+13,Topics in Biology,8,2,1
+14,Advanced Chemistry,5,3,3
+15,Topics in History,2,49,1
+16,Topics in Psychology,5,37,1
+17,Topics in Mathematics,8,49,2
+18,Advanced Biology,10,17,4
+19,Intro to History,9,49,2
+20,Intro to Engineering,9,2,2
+21,Advanced Engineering,1,2,2
+22,Advanced Computer Science,9,28,2
+23,Intro to Computer Science,7,23,3
+24,Advanced Mathematics,9,37,4
+25,Intro to History,8,32,1
+26,Intro to Psychology,1,33,1
+27,Advanced Chemistry,8,1,4
+28,Topics in Biology,8,19,1
+29,Advanced Engineering,3,2,4
+30,Topics in Biology,1,44,1
+31,Topics in English,8,26,2
+32,Advanced Mathematics,3,32,1
+33,Intro to English,3,6,4
+34,Principles of English,1,32,4
+35,Topics in Economics,5,4,4
+36,Intro to Mathematics,10,11,4
+37,Intro to English,7,17,4
+38,Principles of Mathematics,10,38,3
+39,Advanced Biology,9,24,3
+40,Advanced Psychology,7,5,1
+41,Topics in Physics,9,34,4
+42,Topics in Physics,8,6,1
+43,Principles of Economics,2,22,4
+44,Advanced Mathematics,1,11,4
+45,Topics in Psychology,7,48,3
+46,Intro to Computer Science,7,16,3
+47,Intro to Mathematics,8,33,2
+48,Advanced Physics,5,9,3
+49,Topics in Economics,3,6,2
+50,Topics in Biology,8,16,2
+51,Topics in Computer Science,6,29,2
+52,Advanced English,3,3,2
+53,Intro to English,1,20,2
+54,Principles of Economics,3,36,1
+55,Principles of English,5,19,3
+56,Topics in Physics,3,26,2
+57,Advanced Chemistry,1,3,4
+58,Advanced Computer Science,5,19,3
+59,Intro to History,10,20,3
+60,Intro to Computer Science,7,32,2
+61,Topics in Psychology,7,7,1
+62,Advanced Computer Science,9,41,2
+63,Intro to Physics,10,33,1
+64,Intro to Engineering,10,40,4
+65,Intro to Biology,3,39,3
+66,Topics in Mathematics,7,18,4
+67,Advanced Engineering,1,40,1
+68,Intro to Engineering,4,1,1
+69,Intro to English,4,11,4
+70,Principles of Chemistry,5,28,1
+71,Advanced History,7,25,4
+72,Advanced Chemistry,7,50,3
+73,Topics in Physics,4,23,4
+74,Principles of Economics,7,31,3
+75,Principles of Mathematics,3,30,4
+76,Intro to Economics,6,42,1
+77,Intro to Mathematics,2,35,4
+78,Advanced Psychology,10,7,1
+79,Principles of Physics,9,16,4
+80,Principles of Mathematics,5,26,4
+81,Advanced History,6,48,2
+82,Principles of Physics,4,49,1
+83,Topics in Psychology,10,2,2
+84,Principles of Engineering,7,1,1
+85,Intro to Psychology,9,48,2
+86,Principles of Mathematics,7,12,3
+87,Advanced Chemistry,1,5,4
+88,Intro to Mathematics,1,37,1
+89,Advanced Chemistry,9,32,1
+90,Principles of Engineering,9,9,4
+91,Advanced History,4,41,1
+92,Advanced Chemistry,9,35,1
+93,Topics in Chemistry,3,19,2
+94,Intro to Mathematics,7,48,1
+95,Topics in Chemistry,6,16,3
+96,Intro to Computer Science,8,3,3
+97,Principles of Physics,9,20,4
+98,Principles of Physics,5,24,1
+99,Topics in Psychology,1,33,4
+100,Topics in Psychology,3,24,3
